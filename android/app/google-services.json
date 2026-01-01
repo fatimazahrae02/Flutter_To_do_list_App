@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "23805372365",
+    "project_id": "doclink247-cf06d9ab",
+    "storage_bucket": "doclink247-cf06d9ab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23805372365:android:9203e441f9f663e05d4684",
+        "android_client_info": {
+          "package_name": "com.example.to_do_list"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZz3IVHeQKFqc1A_WPIVkXqiy_FmhWh74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
